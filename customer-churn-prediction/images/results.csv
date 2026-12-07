@@ -1,0 +1,3 @@
+model,cv_roc_auc,accuracy,precision,recall,f1,test_roc_auc
+Logistic Regression,0.795,0.723,0.461,0.767,0.576,0.817
+Random Forest,0.779,0.71,0.446,0.751,0.559,0.806
